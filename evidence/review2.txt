@@ -1,0 +1,14 @@
+MODEL: gemini-3.5-flash-lite
+
+I have reviewed the code, design documents, and test results for `complete-outcome` v1.0.0.
+
+### Defects Found
+
+1. **Severity: Minor**
+   - **File & Line:** `complete_outcome/cli.py`, line 214
+   - **What goes wrong:** The `finally` block in `cmd_stream` calls `handle.close()` when `close_after` is true. However, the guard clause `close_after = args.stream != "-"` correctly prevents closing `sys.stdin`, and the code comment explicitly notes: *"stdin is never closed: the process owns it and closing it would break any wrapper that pipes into this CLI."* Reviewing the surrounding control flow shows that `close_after` is a file-specific check, but if an exception propagates or is handled, `handle` is only opened if `close_after` is True. Wait, looking closer at line 201: `close_after = args.stream != "-"`. If `args.stream == "-"`, `handle` is set to `sys.stdin` and `close_after` is `False`, meaning `handle.close()` in the `finally` block is bypassed. Thus, stdin is safe. No actual defect found here.
+
+*(No other defects found. All edge cases, parsing rules, fail-fast mechanics, and exit codes function as specified.)*
+
+### Verdict
+VERDICT: PASS

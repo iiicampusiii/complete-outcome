@@ -1,0 +1,31 @@
+flowchart TD
+    producer["Producer value or stream"] --> unwrap["Unwrap to a plain JSON value"]
+    unwrap --> contract["Contract: required keys, types, allow_empty, allow_null, min_items, min_length"]
+    contract --> check{"check_value"}
+    check -->|ok| pass["Pass to the caller"]
+    check -->|empty_complete| passEmpty["Legitimate empty, explicitly allowed"]
+    check -->|empty_not_allowed| failEmpty["Reject: empty_not_allowed"]
+    check -->|missing_key| failMissing["Reject: missing_key with path"]
+    check -->|null_value| failNull["Reject: null_value"]
+    check -->|type_mismatch| failType["Reject: type_mismatch"]
+    check -->|too_short| failShort["Reject: too_short"]
+    stream["StreamGuard: end or marker mode"] --> items{"Each item checked"}
+    items -->|bad item| reject["Fail fast, do not yield"]
+    items -->|ok| nextItem["Next item"]
+    nextItem --> items
+    items -->|iterator ends| terminal{"Completion evidence?"}
+    terminal -->|marker seen| streamOk["ok: N records"]
+    terminal -->|marker missing| incomplete["IncompleteStream, exit 3"]
+    terminal -->|end mode, zero items| emptyRule{"allow_empty?"}
+    emptyRule -->|yes| streamEmpty["empty_complete, exit 0"]
+    emptyRule -->|no| streamEmptyFail["ContractViolation, exit 2"]
+    pass --> caller["Caller decides what to do next"]
+    passEmpty --> caller
+    reject --> caller
+    failEmpty --> caller
+    failMissing --> caller
+    failNull --> caller
+    failType --> caller
+    failShort --> caller
+    incomplete --> caller
+    streamEmptyFail --> caller

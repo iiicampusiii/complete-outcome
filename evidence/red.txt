@@ -1,0 +1,148 @@
+test_check_empty_string_exit_two (test_cli.CliTests.test_check_empty_string_exit_two) ... FAIL
+test_check_json_output_is_machine_readable (test_cli.CliTests.test_check_json_output_is_machine_readable) ... FAIL
+test_check_ok_exit_zero (test_cli.CliTests.test_check_ok_exit_zero) ... FAIL
+test_check_stdin (test_cli.CliTests.test_check_stdin) ... FAIL
+test_invalid_contract_exit_two (test_cli.CliTests.test_invalid_contract_exit_two) ... FAIL
+test_missing_contract_file_exit_two (test_cli.CliTests.test_missing_contract_file_exit_two) ... FAIL
+test_stream_bad_item_exit_two (test_cli.CliTests.test_stream_bad_item_exit_two) ... FAIL
+test_stream_complete_marker_exit_zero (test_cli.CliTests.test_stream_complete_marker_exit_zero) ... FAIL
+test_stream_empty_allowed_exit_zero (test_cli.CliTests.test_stream_empty_allowed_exit_zero) ... FAIL
+test_stream_empty_not_allowed_exit_two (test_cli.CliTests.test_stream_empty_not_allowed_exit_two) ... FAIL
+test_stream_invalid_json_exit_two (test_cli.CliTests.test_stream_invalid_json_exit_two) ... FAIL
+test_stream_missing_marker_exit_three (test_cli.CliTests.test_stream_missing_marker_exit_three) ... FAIL
+test_core (unittest.loader._FailedTest.test_core) ... ERROR
+
+======================================================================
+ERROR: test_core (unittest.loader._FailedTest.test_core)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_core
+Traceback (most recent call last):
+  File "/home/<user>/.hermes/tools/python-3.14.9+20261021-linux-arm64/lib/python3.14/unittest/loader.py", line 433, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/home/<user>/.hermes/tools/python-3.14.9+20261021-linux-arm64/lib/python3.14/unittest/loader.py", line 374, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_core.py", line 15, in <module>
+    from complete_outcome import (  # noqa: E402
+    ...<14 lines>...
+    )
+ImportError: cannot import name 'CONTRACT_VIOLATION' from 'complete_outcome' (unknown location)
+
+
+======================================================================
+FAIL: test_check_empty_string_exit_two (test_cli.CliTests.test_check_empty_string_exit_two)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 59, in test_check_empty_string_exit_two
+    self.assertEqual(result.returncode, 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_check_json_output_is_machine_readable (test_cli.CliTests.test_check_json_output_is_machine_readable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 66, in test_check_json_output_is_machine_readable
+    self.assertEqual(result.returncode, 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_check_ok_exit_zero (test_cli.CliTests.test_check_ok_exit_zero)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 52, in test_check_ok_exit_zero
+    self.assertEqual(result.returncode, 0, result.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : /home/<user>/.hermes/installs/64b378eaa89a5488/environments/5bba620da758420cb33009f36c085c58/venv/bin/python3: No module named complete_outcome.cli
+
+
+======================================================================
+FAIL: test_check_stdin (test_cli.CliTests.test_check_stdin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 80, in test_check_stdin
+    self.assertEqual(result.returncode, 0, result.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : /home/<user>/.hermes/installs/64b378eaa89a5488/environments/5bba620da758420cb33009f36c085c58/venv/bin/python3: No module named complete_outcome.cli
+
+
+======================================================================
+FAIL: test_invalid_contract_exit_two (test_cli.CliTests.test_invalid_contract_exit_two)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 153, in test_invalid_contract_exit_two
+    self.assertEqual(result.returncode, 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_missing_contract_file_exit_two (test_cli.CliTests.test_missing_contract_file_exit_two)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 159, in test_missing_contract_file_exit_two
+    self.assertEqual(result.returncode, 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_stream_bad_item_exit_two (test_cli.CliTests.test_stream_bad_item_exit_two)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 139, in test_stream_bad_item_exit_two
+    self.assertEqual(result.returncode, 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_stream_complete_marker_exit_zero (test_cli.CliTests.test_stream_complete_marker_exit_zero)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 100, in test_stream_complete_marker_exit_zero
+    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : /home/<user>/.hermes/installs/64b378eaa89a5488/environments/5bba620da758420cb33009f36c085c58/venv/bin/python3: No module named complete_outcome.cli
+
+
+======================================================================
+FAIL: test_stream_empty_allowed_exit_zero (test_cli.CliTests.test_stream_empty_allowed_exit_zero)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 132, in test_stream_empty_allowed_exit_zero
+    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : /home/<user>/.hermes/installs/64b378eaa89a5488/environments/5bba620da758420cb33009f36c085c58/venv/bin/python3: No module named complete_outcome.cli
+
+
+======================================================================
+FAIL: test_stream_empty_not_allowed_exit_two (test_cli.CliTests.test_stream_empty_not_allowed_exit_two)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 125, in test_stream_empty_not_allowed_exit_two
+    self.assertEqual(result.returncode, 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_stream_invalid_json_exit_two (test_cli.CliTests.test_stream_invalid_json_exit_two)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 146, in test_stream_invalid_json_exit_two
+    self.assertEqual(result.returncode, 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_stream_missing_marker_exit_three (test_cli.CliTests.test_stream_missing_marker_exit_three)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/<user>/campos/projects/oxorp/repos/complete-outcome/tests/test_cli.py", line 118, in test_stream_missing_marker_exit_three
+    self.assertEqual(result.returncode, 3)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 3
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.424s
+
+FAILED (failures=12, errors=1)
+EXIT=1

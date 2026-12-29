@@ -1,0 +1,63 @@
+test_check_empty_string_exit_two (test_cli.CliTests.test_check_empty_string_exit_two) ... ok
+test_check_json_output_is_machine_readable (test_cli.CliTests.test_check_json_output_is_machine_readable) ... ok
+test_check_ok_exit_zero (test_cli.CliTests.test_check_ok_exit_zero) ... ok
+test_check_stdin (test_cli.CliTests.test_check_stdin) ... ok
+test_check_success_line_is_pinned (test_cli.CliTests.test_check_success_line_is_pinned) ... ok
+test_complete_value_version_string_is_not_coerced (test_cli.CliTests.test_complete_value_version_string_is_not_coerced) ... ok
+test_empty_line_is_skipped (test_cli.CliTests.test_empty_line_is_skipped) ... ok
+test_example_output_is_pinned (test_cli.CliTests.test_example_output_is_pinned) ... ok
+test_invalid_contract_exit_two (test_cli.CliTests.test_invalid_contract_exit_two) ... ok
+test_missing_contract_file_exit_two (test_cli.CliTests.test_missing_contract_file_exit_two) ... ok
+test_parse_scalar_keeps_version_strings (test_cli.CliTests.test_parse_scalar_keeps_version_strings) ... ok
+test_stream_bad_item_exit_two (test_cli.CliTests.test_stream_bad_item_exit_two) ... ok
+test_stream_bad_item_line_is_pinned (test_cli.CliTests.test_stream_bad_item_line_is_pinned) ... ok
+test_stream_complete_marker_exit_zero (test_cli.CliTests.test_stream_complete_marker_exit_zero) ... ok
+test_stream_empty_allowed_exit_zero (test_cli.CliTests.test_stream_empty_allowed_exit_zero) ... ok
+test_stream_empty_line_is_pinned (test_cli.CliTests.test_stream_empty_line_is_pinned) ... ok
+test_stream_empty_not_allowed_exit_two (test_cli.CliTests.test_stream_empty_not_allowed_exit_two) ... ok
+test_stream_incomplete_line_is_pinned (test_cli.CliTests.test_stream_incomplete_line_is_pinned) ... ok
+test_stream_invalid_json_exit_two (test_cli.CliTests.test_stream_invalid_json_exit_two) ... ok
+test_stream_json_keeps_unicode (test_cli.CliTests.test_stream_json_keeps_unicode) ... ok
+test_stream_missing_marker_exit_three (test_cli.CliTests.test_stream_missing_marker_exit_three) ... ok
+test_stream_success_line_is_pinned (test_cli.CliTests.test_stream_success_line_is_pinned) ... ok
+test_whitespace_only_line_is_invalid_json (test_cli.CliTests.test_whitespace_only_line_is_invalid_json) ... ok
+test_empty_array_allowed (test_core.CheckValueTests.test_empty_array_allowed) ... ok
+test_empty_array_rejected_by_default (test_core.CheckValueTests.test_empty_array_rejected_by_default) ... ok
+test_empty_dict_rejected_and_allowed (test_core.CheckValueTests.test_empty_dict_rejected_and_allowed) ... ok
+test_empty_string_allowed_is_empty_complete (test_core.CheckValueTests.test_empty_string_allowed_is_empty_complete) ... ok
+test_empty_string_is_rejected_by_default (test_core.CheckValueTests.test_empty_string_is_rejected_by_default) ... ok
+test_integer_is_not_a_number_bool (test_core.CheckValueTests.test_integer_is_not_a_number_bool) ... ok
+test_min_items_on_dict_counts_keys (test_core.CheckValueTests.test_min_items_on_dict_counts_keys) ... ok
+test_min_items_on_list (test_core.CheckValueTests.test_min_items_on_list) ... ok
+test_min_items_on_string_is_too_short (test_core.CheckValueTests.test_min_items_on_string_is_too_short) ... ok
+test_min_length_on_array_is_too_short (test_core.CheckValueTests.test_min_length_on_array_is_too_short) ... ok
+test_min_length_on_string (test_core.CheckValueTests.test_min_length_on_string) ... ok
+test_missing_required_key_reports_path (test_core.CheckValueTests.test_missing_required_key_reports_path) ... ok
+test_non_empty_string_is_ok (test_core.CheckValueTests.test_non_empty_string_is_ok) ... ok
+test_null_allowed_when_declared (test_core.CheckValueTests.test_null_allowed_when_declared) ... ok
+test_null_rejected_by_default (test_core.CheckValueTests.test_null_rejected_by_default) ... ok
+test_scalar_with_declared_minimum_is_too_short (test_core.CheckValueTests.test_scalar_with_declared_minimum_is_too_short) ... ok
+test_set_is_not_ok (test_core.CheckValueTests.test_set_is_not_ok) ... ok
+test_top_level_null_rejected_and_allowed (test_core.CheckValueTests.test_top_level_null_rejected_and_allowed) ... ok
+test_top_level_type_is_enforced (test_core.CheckValueTests.test_top_level_type_is_enforced) ... ok
+test_tuple_is_an_array (test_core.CheckValueTests.test_tuple_is_an_array) ... ok
+test_type_mismatch_reports_path_and_types (test_core.CheckValueTests.test_type_mismatch_reports_path_and_types) ... ok
+test_unknown_python_object_is_not_ok (test_core.CheckValueTests.test_unknown_python_object_is_not_ok) ... ok
+test_valid_payload_passes_all_declared_rules (test_core.CheckValueTests.test_valid_payload_passes_all_declared_rules) ... ok
+test_bad_item_fails_fast_and_is_not_yielded (test_core.StreamGuardTests.test_bad_item_fails_fast_and_is_not_yielded) ... ok
+test_check_stream_returns_verdict_instead_of_raising (test_core.StreamGuardTests.test_check_stream_returns_verdict_instead_of_raising) ... ok
+test_end_mode_accepts_items (test_core.StreamGuardTests.test_end_mode_accepts_items) ... ok
+test_end_mode_empty_allowed (test_core.StreamGuardTests.test_end_mode_empty_allowed) ... ok
+test_end_mode_empty_not_allowed_raises (test_core.StreamGuardTests.test_end_mode_empty_not_allowed_raises) ... ok
+test_invalid_marker_does_not_mark_completed (test_core.StreamGuardTests.test_invalid_marker_does_not_mark_completed) ... ok
+test_items_excludes_failed_item (test_core.StreamGuardTests.test_items_excludes_failed_item) ... ok
+test_marker_mode_complete (test_core.StreamGuardTests.test_marker_mode_complete) ... ok
+test_marker_mode_incomplete_without_marker (test_core.StreamGuardTests.test_marker_mode_incomplete_without_marker) ... ok
+test_marker_mode_requires_complete_when (test_core.StreamGuardTests.test_marker_mode_requires_complete_when) ... ok
+test_marker_mode_still_validates_each_item (test_core.StreamGuardTests.test_marker_mode_still_validates_each_item) ... ok
+
+----------------------------------------------------------------------
+Ran 57 tests in 1.568s
+
+OK
+EXIT=0

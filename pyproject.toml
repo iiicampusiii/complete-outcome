@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "complete-outcome"
+version = "1.0.0"
+description = "Declare what complete means, then enforce it for agent results and streams."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "iiicamposiii" }]
+dependencies = []
+
+[project.scripts]
+complete-outcome = "complete_outcome.cli:main"
+
+[tool.setuptools]
+packages = ["complete_outcome"]
