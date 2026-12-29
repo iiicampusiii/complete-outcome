@@ -1,0 +1,4 @@
+timestamp: 2026-12-29T07:39:56Z
+readback: {"default_branch":"main","description":"Fail-closed completeness contract for agent outputs: classify empty, missing, null, short and partial results with a path and a non-zero exit. Stdlib-only Python CLI, zero runtime dependencies.","full_name":"iiicampusiii/complete-outcome","private":false,"topic_count":10,"topics":"agent, ai-agents, cli, fail-closed, jsonl, observability, python, stdlib, streaming, validation"}
+http_200: 200
+readme_has_57_tests: 1
